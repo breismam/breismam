@@ -1,4 +1,3 @@
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/bb612f08-b16d-47f8-b29b-525829a4a0e4" />
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:2DD4A7,35:5BC8FF,70:B79CFF,100:FF7A90&text=De%20la%20se%C3%B1al%20biol%C3%B3gica%20al%20dato&fontColor=FFFFFF&fontSize=40&fontAlignY=38&desc=Investigaci%C3%B3n%20%C2%B7%20Hardware%20%C2%B7%20IoT%20%C2%B7%20Apps%20%C2%B7%20IA&descSize=18&descAlignY=60&animation=fadeIn" alt="De la señal biológica al dato" width="100%"/>
@@ -226,8 +225,5 @@ Instalación y gestión de redes, configuración de servidores, clonación y for
 <a href="https://co.linkedin.com/company/xiua-electronics-s-a-s"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:FF7A90,35:B79CFF,70:5BC8FF,100:2DD4A7&section=footer" alt="" width="100%"/>
-
-</div>
-<img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:2DD4A7,60:0c3b2c,100:04150f&section=footer" alt="" width="100%"/>
 
 </div>
