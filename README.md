@@ -12,20 +12,53 @@
 
 </div>
 
-Soy ingeniero electrónico. Estudio la Maestría en Ingeniería Electrónica y de Computadores en la Universidad de los Andes, donde también soy asistente graduado, enseño electrónica en CUN y dirijo XiuaElectronics S.A.S., desde donde desarrollo hardware, apps y plataformas para clientes.
+**Estudios**<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1000&pause=1000&color=E6E3FF&vCenter=true&width=24&height=24&lines=%E2%97%8F&repeat=false" height="14" alt="●"/> **Pregrado** · Ingeniería Electrónica<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1000&pause=1000&color=8E89D9&vCenter=true&width=24&height=24&lines=%E2%97%8F&repeat=false" height="14" alt="●"/> **Maestría** · Ingeniería Electrónica y de Computadores, Universidad de los Andes<br/>
+
+**Intereses**<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1000&pause=1000&color=E6E3FF&vCenter=true&width=24&height=24&lines=%E2%97%8F&repeat=false" height="14" alt="●"/> **Bioelectroquímica** · cosecha de energía desde plantas y suelo<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1000&pause=1000&color=8E89D9&vCenter=true&width=24&height=24&lines=%E2%97%8F&repeat=false" height="14" alt="●"/> **Sensores** · monitoreo ambiental y redes de sensores bioinspiradas<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1000&pause=1000&color=5E7BA3&vCenter=true&width=24&height=24&lines=%E2%97%8F&repeat=false" height="14" alt="●"/> **Embebidos e IoT** · sistemas de ultrabajo consumo y energía autónoma<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1000&pause=1000&color=6561B1&vCenter=true&width=24&height=24&lines=%E2%97%8F&repeat=false" height="14" alt="●"/> **Instrumentación** · electrónica para medir sistemas electroquímicos<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1000&pause=1000&color=E6E3FF&vCenter=true&width=24&height=24&lines=%E2%97%8F&repeat=false" height="14" alt="●"/> **Inteligencia aplicada** · IA en electrónica y robots que se adaptan<br/>
 
 Trabajo en toda la cadena que lleva una señal del mundo físico hasta una decisión: el electrodo que mide, la electrónica que la acondiciona, el firmware que la procesa, el enlace que la transporta y la app que la muestra.
 
 <p><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1400&color=E6E3FF&vCenter=true&width=560&height=36&lines=Mapa+mental&repeat=false" alt="Mapa mental"/></p>
 
-<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=2400&color=8E89D9&vCenter=true&width=460&height=46&lines=T%C3%A9cnica++%E2%87%84++Naturaleza" alt="Técnica dialoga con Naturaleza"/></div>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1000&pause=1000&color=E6E3FF&vCenter=true&width=24&height=24&lines=%E2%97%8F&repeat=false" height="14" alt="●"/> **Energía** · BioHarvest · cosecha en plantas · electrodos biocompatibles · ultrabajo consumo<br/>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1000&pause=1000&color=8E89D9&vCenter=true&width=24&height=24&lines=%E2%97%8F&repeat=false" height="14" alt="●"/> **Sensores** · BioSwarm-Sense · metales pesados en ríos amazónicos · enjambre descentralizado<br/>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1000&pause=1000&color=5E7BA3&vCenter=true&width=24&height=24&lines=%E2%97%8F&repeat=false" height="14" alt="●"/> **Instrumentación** · EIS · potenciostatos · front-ends de bajo ruido · adquisición de datos<br/>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1000&pause=1000&color=6561B1&vCenter=true&width=24&height=24&lines=%E2%97%8F&repeat=false" height="14" alt="●"/> **Hardware e IoT** · Altium · KiCad · STM32 · ESP32 · FPGA con VHDL · LoRa · WiFi · 4G · RS485 · CAN<br/>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1000&pause=1000&color=E6E3FF&vCenter=true&width=24&height=24&lines=%E2%97%8F&repeat=false" height="14" alt="●"/> **Software e IA** · Android · Kotlin · plataformas web · chatbots · LLM · análisis de documentos<br/>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1000&pause=1000&color=8E89D9&vCenter=true&width=24&height=24&lines=%E2%97%8F&repeat=false" height="14" alt="●"/> **Robótica** · Firefly Algorithm · marcha tolerante a fallas · aprendizaje por refuerzo<br/>
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'Segoe UI, Helvetica, Arial, sans-serif','fontSize':'15px','lineColor':'#8E89D9','cScale0':'#6561B1','cScale1':'#594E91','cScale2':'#5E7BA3','cScale3':'#8E89D9','cScale4':'#3E3F62','cScale5':'#003390','cScale6':'#7A6FD0','git0':'#6561B1','gitBranchLabel0':'#ffffff','cScaleLabel6':'#ffffff','cScaleLabel0':'#ffffff','cScaleLabel1':'#ffffff','cScaleLabel2':'#ffffff','cScaleLabel3':'#ffffff','cScaleLabel4':'#ffffff','cScaleLabel5':'#ffffff'}}}%%
+mindmap
+  root((Técnica ⇄ Naturaleza))
+    en((Energía))
+      BioHarvest
+      Cosecha en plantas
+      Electrodos biocompatibles
+      Ultrabajo consumo
+    se((Sensores))
+      BioSwarm-Sense
+      Metales pesados
+      Enjambre descentralizado
+    ins((Instrumentación))
+      EIS
+      Potenciostatos
+      Front-ends de bajo ruido
+    hw((Hardware e IoT))
+      Altium y KiCad
+      STM32 y ESP32
+      FPGA con VHDL
+      LoRa · WiFi · 4G
+      RS485 y CAN
+    sw((Software e IA))
+      Android y Kotlin
+      Plataformas web
+      Chatbots y LLM
+    ro((Robótica))
+      Firefly Algorithm
+      Marcha tolerante a fallas
+      Aprendizaje por refuerzo
+```
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=44&color=0:3E3F62,40:594E91,75:6561B1,100:8E89D9&section=header" alt="" width="100%"/>
 
