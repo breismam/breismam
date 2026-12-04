@@ -12,6 +12,7 @@
 
 </div>
 
+
 **Interests**<br/>
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1000&pause=1000&color=E6E3FF&vCenter=true&width=24&height=24&lines=%E2%97%8F&repeat=false" height="14" alt="●"/> **Bioelectrochemistry** · energy harvesting from plants and soil<br/>
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1000&pause=1000&color=8E89D9&vCenter=true&width=24&height=24&lines=%E2%97%8F&repeat=false" height="14" alt="●"/> **Sensors** · environmental monitoring and bio-inspired sensor networks<br/>
@@ -22,7 +23,9 @@
 **Off the keyboard**<br/>
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1000&pause=1000&color=E6E3FF&vCenter=true&width=24&height=24&lines=%E2%97%8F&repeat=false" height="14" alt="●"/> **Riding** · exploring on Raiko, my motorcycle<br/>
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1000&pause=1000&color=8E89D9&vCenter=true&width=24&height=24&lines=%E2%97%8F&repeat=false" height="14" alt="●"/> **Anime** · my favorite way to switch off<br/>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1000&pause=1000&color=5E7BA3&vCenter=true&width=24&height=24&lines=%E2%97%8F&repeat=false" height="14" alt="●"/> **Music** · always playing in the background<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1000&pause=1000&color=5E7BA3&vCenter=true&width=24&height=24&lines=%E2%97%8F&repeat=false" height="14" alt="●"/> **Metal Music** · always playing in the background<br/>
+
+✦ A short story on AI, in Spanish, whose opening paragraph won a micro-fiction contest by MIT Technology Review en español. Enjoy it: [El auxilio de un demonio](https://xiuaelectronics.com/blog/el-auxilio-de-un-demonio)
 
 I work across the whole chain that takes a signal from the physical world to a decision: the electrode that measures, the electronics that condition it, the firmware that processes it, the link that carries it, and the app that displays it.
 
