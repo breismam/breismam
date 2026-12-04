@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" role="img" aria-label="La técnica no domina la naturaleza: dialoga con ella">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="0.4"><stop offset="0" stop-color="#1fb58c"/><stop offset=".35" stop-color="#3a9ad9"/><stop offset=".7" stop-color="#8a6fe0"/><stop offset="1" stop-color="#e5687f"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff" stop-opacity=".22"/><stop offset="1" stop-color="#ffffff" stop-opacity=".05"/></linearGradient>
+</defs>
+<path fill="url(#g)" d="M0 0H1200V255C1020 305 860 205 640 255C420 305 220 215 0 265Z"><animate attributeName="d" dur="9s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" values="M0 0H1200V255C1020 305 860 205 640 255C420 305 220 215 0 265Z;M0 0H1200V275C1000 215 840 295 620 240C400 195 200 285 0 245Z;M0 0H1200V255C1020 305 860 205 640 255C420 305 220 215 0 265Z"/></path>
+<path fill="url(#g2)" d="M0 0H1200V275C1000 215 840 295 620 240C400 195 200 285 0 245Z"><animate attributeName="d" dur="11s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" values="M0 0H1200V275C1000 215 840 295 620 240C400 195 200 285 0 245Z;M0 0H1200V255C1020 305 860 205 640 255C420 305 220 215 0 265Z;M0 0H1200V275C1000 215 840 295 620 240C400 195 200 285 0 245Z"/></path>
+<g fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="2" stroke-linecap="round">
+<path d="M1180 20 C1080 60 1000 120 930 210"/>
+<path d="M1130 55 C1100 40 1060 45 1030 70"/><path d="M1085 100 C1120 100 1150 125 1160 155"/>
+<path d="M1020 150 C990 125 950 125 920 140"/><path d="M965 195 C1000 190 1030 210 1040 240"/>
+</g>
+<g fill="#fff" fill-opacity=".14">
+<ellipse cx="1030" cy="62" rx="34" ry="12" transform="rotate(-25 1030 62)"><animateTransform attributeName="transform" type="rotate" values="-25 1030 62;-15 1030 62;-25 1030 62" dur="6s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="1160" cy="150" rx="30" ry="11" transform="rotate(55 1160 150)"><animateTransform attributeName="transform" type="rotate" values="55 1160 150;65 1160 150;55 1160 150" dur="7s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="925" cy="138" rx="30" ry="10" transform="rotate(-155 925 138)"><animateTransform attributeName="transform" type="rotate" values="-155 925 138;-145 925 138;-155 925 138" dur="8s" repeatCount="indefinite"/></ellipse>
+</g>
+<text x="70" y="115" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="46" font-weight="700" fill="#fff">La técnica no domina la naturaleza:</text>
+<text x="70" y="172" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="46" font-weight="700" fill="#fff">dialoga con ella.</text>
+<text x="72" y="214" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#fff" fill-opacity=".92" letter-spacing="1">Investigación  ·  Hardware  ·  IoT  ·  Apps  ·  IA</text>
+</svg>
