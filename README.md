@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:2DD4A7,35:5BC8FF,70:B79CFF,100:FF7A90&text=De%20la%20se%C3%B1al%20biol%C3%B3gica%20al%20dato&fontColor=FFFFFF&fontSize=40&fontAlignY=38&desc=Investigaci%C3%B3n%20%C2%B7%20Hardware%20%C2%B7%20IoT%20%C2%B7%20Apps%20%C2%B7%20IA&descSize=18&descAlignY=60&animation=fadeIn" alt="De la señal biológica al dato" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:2DD4A7,35:5BC8FF,70:B79CFF,100:FF7A90&text=La%20t%C3%A9cnica%20no%20domina%20la%20naturaleza%3A%20dialoga%20con%20ella&fontColor=FFFFFF&fontSize=34&fontAlignY=38&desc=Investigaci%C3%B3n%20%C2%B7%20Hardware%20%C2%B7%20IoT%20%C2%B7%20Apps%20%C2%B7%20IA&descSize=18&descAlignY=60&animation=fadeIn" alt="La técnica no domina la naturaleza: dialoga con ella" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1400&color=2DD4A7&center=true&vCenter=true&width=760&lines=Energ%C3%ADa+que+sale+de+las+plantas;Potenciostatos+y+espectroscop%C3%ADa+de+impedancia;Redes+de+sensores+bioinspiradas;Hardware+industrial%3A+RS485%2C+CAN%2C+LoRa%2C+WiFi%2C+4G;Apps+Android%2C+plataformas+web+y+asistentes+con+IA" alt="Áreas de trabajo"/>
 
@@ -10,25 +10,31 @@
 
 Trabajo en toda la cadena que lleva una señal del mundo físico hasta una decisión: el electrodo que mide, la electrónica que la acondiciona, el firmware que la procesa, el enlace que la transporta y la aplicación que la muestra.
 
-## La cadena completa
+## Mapa mental
 
 <table align="center">
 <tr>
-<td align="center"><img src="https://img.shields.io/badge/Electrodo%20%2F%20Sensor-2DD4A7?style=for-the-badge" alt="Electrodo"/><br/><sub>bioelectroquímica, capacitivo</sub></td>
-<td align="center"><b>→</b></td>
-<td align="center"><img src="https://img.shields.io/badge/Front--end-5BC8FF?style=for-the-badge" alt="Front-end"/><br/><sub>bajo ruido, EIS</sub></td>
-<td align="center"><b>→</b></td>
-<td align="center"><img src="https://img.shields.io/badge/Firmware-FFB454?style=for-the-badge" alt="Firmware"/><br/><sub>STM32, ESP32, FPGA</sub></td>
-<td align="center"><b>→</b></td>
-<td align="center"><img src="https://img.shields.io/badge/Enlace-FF7A90?style=for-the-badge" alt="Enlace"/><br/><sub>LoRa, WiFi, 4G, RS485, CAN</sub></td>
-<td align="center"><b>→</b></td>
-<td align="center"><img src="https://img.shields.io/badge/Nube%20%2F%20Edge-B79CFF?style=for-the-badge" alt="Nube"/><br/><sub>telemetría en tiempo real</sub></td>
-<td align="center"><b>→</b></td>
-<td align="center"><img src="https://img.shields.io/badge/App%20%2F%20IA-FFD166?style=for-the-badge&labelColor=333" alt="App"/><br/><sub>Android, web, LLM</sub></td>
+<td align="right" valign="middle">
+
+<img src="https://img.shields.io/badge/Energía-2DD4A7?style=for-the-badge" alt="Energía"/><br/><img src="https://img.shields.io/badge/BioHarvest-2DD4A7?style=flat-square" alt="BioHarvest"/><br/><img src="https://img.shields.io/badge/Cosecha%20en%20plantas-2DD4A7?style=flat-square" alt="Cosecha%20en%20plantas"/><br/><img src="https://img.shields.io/badge/Ultrabajo%20consumo-2DD4A7?style=flat-square" alt="Ultrabajo%20consumo"/><br/><br/><img src="https://img.shields.io/badge/Sensores-5BC8FF?style=for-the-badge" alt="Sensores"/><br/><img src="https://img.shields.io/badge/BioSwarm--Sense-5BC8FF?style=flat-square" alt="BioSwarm--Sense"/><br/><img src="https://img.shields.io/badge/Metales%20pesados-5BC8FF?style=flat-square" alt="Metales%20pesados"/><br/><img src="https://img.shields.io/badge/Enjambre%20descentralizado-5BC8FF?style=flat-square" alt="Enjambre%20descentralizado"/><br/><br/><img src="https://img.shields.io/badge/Instrumentación-B79CFF?style=for-the-badge" alt="Instrumentación"/><br/><img src="https://img.shields.io/badge/EIS-B79CFF?style=flat-square" alt="EIS"/><br/><img src="https://img.shields.io/badge/Potenciostatos-B79CFF?style=flat-square" alt="Potenciostatos"/><br/><img src="https://img.shields.io/badge/Adquisición%20de%20datos-B79CFF?style=flat-square" alt="Adquisición%20de%20datos"/>
+
+</td>
+<td align="center" valign="middle"><b>&larr;</b></td>
+<td align="center" valign="middle">
+
+<img src="https://img.shields.io/badge/Técnica-5BC8FF?style=for-the-badge" alt="Técnica"/><br/><br/><sub><i>dialoga con</i></sub><br/><br/><img src="https://img.shields.io/badge/Naturaleza-2DD4A7?style=for-the-badge" alt="Naturaleza"/>
+
+</td>
+<td align="center" valign="middle"><b>&rarr;</b></td>
+<td align="left" valign="middle">
+
+<img src="https://img.shields.io/badge/Hardware%20e%20IoT-FFB454?style=for-the-badge" alt="Hardware%20e%20IoT"/><br/><img src="https://img.shields.io/badge/STM32%20%C2%B7%20ESP32%20%C2%B7%20FPGA-FFB454?style=flat-square" alt="STM32%20%C2%B7%20ESP32%20%C2%B7%20FPGA"/><br/><img src="https://img.shields.io/badge/LoRa%20%C2%B7%204G%20%C2%B7%20RS485%20%C2%B7%20CAN-FFB454?style=flat-square" alt="LoRa%20%C2%B7%204G%20%C2%B7%20RS485%20%C2%B7%20CAN"/><br/><img src="https://img.shields.io/badge/Edge%20computing-FFB454?style=flat-square" alt="Edge%20computing"/><br/><br/><img src="https://img.shields.io/badge/Software%20e%20IA-FFD166?style=for-the-badge" alt="Software%20e%20IA"/><br/><img src="https://img.shields.io/badge/Android%20%C2%B7%20Kotlin-FFD166?style=flat-square" alt="Android%20%C2%B7%20Kotlin"/><br/><img src="https://img.shields.io/badge/Plataformas%20web-FFD166?style=flat-square" alt="Plataformas%20web"/><br/><img src="https://img.shields.io/badge/LLM%20y%20asistentes-FFD166?style=flat-square" alt="LLM%20y%20asistentes"/><br/><br/><img src="https://img.shields.io/badge/Robótica-FF7A90?style=for-the-badge" alt="Robótica"/><br/><img src="https://img.shields.io/badge/Firefly%20Algorithm-FF7A90?style=flat-square" alt="Firefly%20Algorithm"/><br/><img src="https://img.shields.io/badge/Marcha%20tolerante%20a%20fallas-FF7A90?style=flat-square" alt="Marcha%20tolerante%20a%20fallas"/><br/><img src="https://img.shields.io/badge/Control-FF7A90?style=flat-square" alt="Control"/>
+
+</td>
 </tr>
 </table>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:2DD4A7,35:5BC8FF,70:B79CFF,100:FF7A90" width="100%" alt=""/>
 
 ## Investigación
 
@@ -71,7 +77,7 @@ La espectroscopía de impedancia (EIS) separa la resistencia de la solución, la
 </tr>
 </table>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:2DD4A7,35:5BC8FF,70:B79CFF,100:FF7A90" width="100%" alt=""/>
 
 ## Hardware e IoT a la medida
 
@@ -105,7 +111,7 @@ Diseño y prototipado de placas, etapas de potencia y control de energía, con f
 </tr>
 </table>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:2DD4A7,35:5BC8FF,70:B79CFF,100:FF7A90" width="100%" alt=""/>
 
 ## Software, apps y plataformas
 
@@ -167,7 +173,7 @@ Desarrollo web, apps Android nativas, APIs y sistemas de gestión a la medida, c
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
 <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#"/>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:2DD4A7,35:5BC8FF,70:B79CFF,100:FF7A90" width="100%" alt=""/>
 
 ## Inteligencia artificial
 
@@ -192,7 +198,7 @@ Machine learning y aprendizaje por refuerzo orientados a control y sistemas cibe
 </tr>
 </table>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:2DD4A7,35:5BC8FF,70:B79CFF,100:FF7A90" width="100%" alt=""/>
 
 ## Infraestructura y soporte IT
 
@@ -204,7 +210,7 @@ Machine learning y aprendizaje por refuerzo orientados a control y sistemas cibe
 
 Instalación y gestión de redes, configuración de servidores, clonación y formateo de equipos, repotenciación de PCs, portátiles y servidores, mantenimiento preventivo y correctivo, y consultoría de auditoría.
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:2DD4A7,35:5BC8FF,70:B79CFF,100:FF7A90" width="100%" alt=""/>
 
 ## Repositorios
 
