@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:3E3F62,40:594E91,75:6561B1,100:8E89D9&text=La%20t%C3%A9cnica%20no%20domina%20la%20naturaleza%3A%20dialoga%20con%20ella&fontColor=FFFFFF&fontSize=32&fontAlignY=36&desc=Investigaci%C3%B3n%20%C2%B7%20Hardware%20%C2%B7%20IoT%20%C2%B7%20Apps%20%C2%B7%20IA&descSize=16&descAlignY=58&descAlign=50&animation=fadeIn" alt="La técnica no domina la naturaleza: dialoga con ella" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1600&color=E6E3FF&vCenter=true&width=520&height=44&lines=V+%3D+I+%C2%B7+R;I+%3D+V+%2F+R;R+%3D+V+%2F+I;P+%3D+V+%C2%B7+I" alt="Ley de Ohm"/>
+
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1400&color=8E89D9&vCenter=true&width=760&height=34&lines=Energ%C3%ADa+que+sale+de+las+plantas;Potenciostatos+y+espectroscop%C3%ADa+de+impedancia;Redes+de+sensores+como+un+enjambre;Placas+en+Altium%2C+firmware+en+C%2C+enlaces+LoRa+y+4G;Robots+que+se+reconfiguran+cuando+una+pata+falla;Apps+Android%2C+plataformas+web+y+asistentes+con+IA" alt="Áreas de trabajo"/>
 
