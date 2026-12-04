@@ -33,14 +33,16 @@ I work across the whole chain that takes a signal from the physical world to a d
 mindmap
   root((Technology ⇄ Nature))
     en((Bio-energy))
-      BioHarvest
-      Plant-soil harvesting
+      Energy harvesting
+      Plant-soil bioelectricity
       Biocompatible electrodes
       Ultra-low-power nodes
     se((Sensing))
-      BioSwarm-Sense
-      Heavy metals in rivers
-      Decentralized swarm
+      Biosensing
+      Electrical sensing
+      Capacitive sensing
+      Environmental monitoring
+      Swarm sensor networks
     ins((Instrumentation))
       Impedance spectroscopy
       Low-cost potentiostats
