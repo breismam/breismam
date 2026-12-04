@@ -4,9 +4,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B3D2E,50:127A5A,100:2DD4A7&text=Breismam%20Rueda&fontColor=FFFFFF&fontSize=54&fontAlignY=36&desc=Electr%C3%B3nica%20%C2%B7%20Bioelectroqu%C3%ADmica%20%C2%B7%20Embebidos%20%C2%B7%20IoT&descSize=18&descAlignY=58" alt="Breismam Rueda" width="100%"/>
 
-**Ingeniero Electrónico e investigador**
-Maestría en Ingeniería Electrónica y de Computadores, Universidad de los Andes
-Fundador de XiuaElectronics S.A.S. | Docente en CUN | Bogotá, Colombia
 
 <img src="https://img.shields.io/badge/Bioelectroqu%C3%ADmica-0B3D2E?style=for-the-badge" alt="Bioelectroquímica"/>
 <img src="https://img.shields.io/badge/Sistemas%20Embebidos-127A5A?style=for-the-badge" alt="Sistemas Embebidos"/>
