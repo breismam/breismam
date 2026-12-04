@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:8E89D9,35:6561B1,70:594E91,100:3E3F62&text=V%20%3D%20I%20%C2%B7%20R%20%20%20%20%20P%20%3D%20V%20%C2%B7%20I%20%20%20%20%20R%20%3D%20V%20/%20I%20%20%20%20%20%CE%A9&fontColor=FFFFFF33&fontSize=40&fontAlignY=50&animation=twinkling" alt="" width="100%"/>
 <img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:3E3F62,40:594E91,75:6561B1,100:8E89D9&text=La%20t%C3%A9cnica%20no%20domina%20la%20naturaleza%3A%20dialoga%20con%20ella&fontColor=FFFFFF&fontSize=32&fontAlignY=36&desc=Investigaci%C3%B3n%20%C2%B7%20Hardware%20%C2%B7%20IoT%20%C2%B7%20Apps%20%C2%B7%20IA&descSize=16&descAlignY=58&descAlign=50&animation=fadeIn" alt="La técnica no domina la naturaleza: dialoga con ella" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1600&color=E6E3FF&vCenter=true&width=520&height=44&lines=V+%3D+I+%C2%B7+R;I+%3D+V+%2F+R;R+%3D+V+%2F+I;P+%3D+V+%C2%B7+I" alt="Ley de Ohm"/>
