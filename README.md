@@ -1,3 +1,6 @@
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/bb612f08-b16d-47f8-b29b-525829a4a0e4" />
+
+
 # Hola, soy Breismam 👋
 
 **Ingeniero Electrónico, investigador y desarrollador tecnológico** enfocado en la intersección entre **bioelectroquímica, sistemas embebidos, Internet de las Cosas (IoT) e instrumentación electrónica**.
