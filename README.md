@@ -25,39 +25,49 @@
 
 Trabajo en toda la cadena que lleva una señal del mundo físico hasta una decisión: el electrodo que mide, la electrónica que la acondiciona, el firmware que la procesa, el enlace que la transporta y la app que la muestra.
 
-<p><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1400&color=E6E3FF&vCenter=true&width=560&height=36&lines=Mapa+mental&repeat=false" alt="Mapa mental"/></p>
+<p><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1400&color=E6E3FF&vCenter=true&width=560&height=36&lines=Mapa+mental&repeat=false" alt="Mi ecosistema de trabajo"/></p>
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Segoe UI, Helvetica, Arial, sans-serif','fontSize':'15px','lineColor':'#8E89D9','cScale0':'#6561B1','cScale1':'#594E91','cScale2':'#5E7BA3','cScale3':'#8E89D9','cScale4':'#3E3F62','cScale5':'#003390','cScale6':'#7A6FD0','git0':'#6561B1','gitBranchLabel0':'#ffffff','cScaleLabel6':'#ffffff','cScaleLabel0':'#ffffff','cScaleLabel1':'#ffffff','cScaleLabel2':'#ffffff','cScaleLabel3':'#ffffff','cScaleLabel4':'#ffffff','cScaleLabel5':'#ffffff'}}}%%
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'Segoe UI, Helvetica, Arial, sans-serif','fontSize':'15px','lineColor':'#8E89D9','cScale0':'#6561B1','cScale1':'#594E91','cScale2':'#5E7BA3','cScale3':'#8E89D9','cScale4':'#3E3F62','cScale5':'#003390','cScale6':'#7A6FD0','cScale7':'#4C4A9A','git0':'#6561B1','gitBranchLabel0':'#ffffff','cScaleLabel0':'#ffffff','cScaleLabel1':'#ffffff','cScaleLabel2':'#ffffff','cScaleLabel3':'#ffffff','cScaleLabel4':'#ffffff','cScaleLabel5':'#ffffff','cScaleLabel6':'#ffffff','cScaleLabel7':'#ffffff'}}}%%
 mindmap
-  root((Técnica ⇄ Naturaleza))
-    en((Energía))
+  root((Technique ⇄ Nature))
+    en((Bio-energy))
       BioHarvest
-      Cosecha en plantas
-      Electrodos biocompatibles
-      Ultrabajo consumo
-    se((Sensores))
+      Plant-soil harvesting
+      Biocompatible electrodes
+      Ultra-low-power nodes
+    se((Sensing))
       BioSwarm-Sense
-      Metales pesados
-      Enjambre descentralizado
-    ins((Instrumentación))
-      EIS
-      Potenciostatos
-      Front-ends de bajo ruido
-    hw((Hardware e IoT))
-      Altium y KiCad
-      STM32 y ESP32
-      FPGA con VHDL
-      LoRa · WiFi · 4G
-      RS485 y CAN
-    sw((Software e IA))
-      Android y Kotlin
-      Plataformas web
-      Chatbots y LLM
-    ro((Robótica))
-      Firefly Algorithm
-      Marcha tolerante a fallas
-      Aprendizaje por refuerzo
+      Heavy metals in rivers
+      Decentralized swarm
+    ins((Instrumentation))
+      Impedance spectroscopy
+      Low-cost potentiostats
+      Low-noise front-ends
+    hw((Embedded and IoT))
+      Design
+        Altium
+        KiCad
+      Platforms
+        STM32 · ESP32
+        FPGA with VHDL
+      Links
+        LoRa · WiFi · 4G
+        RS485 · CAN
+    ev((Adaptive and Evolutionary))
+      Evolutionary and swarm
+        Firefly Algorithm
+        Metaheuristics
+      Learning
+        Reinforcement learning
+    ro((Robotics))
+      Legged robots
+      Fault-tolerant gait
+      Cyber-physical control
+    sw((Software and AI))
+      Native Android: Kotlin
+      Web platforms
+      Chatbots and LLMs
 ```
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=44&color=0:3E3F62,40:594E91,75:6561B1,100:8E89D9&section=header" alt="" width="100%"/>
@@ -74,13 +84,10 @@ mindmap
 
 <p><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1400&color=E6E3FF&vCenter=true&width=560&height=36&lines=M%C3%A1s+de+lo+que+hago&repeat=false" alt="Más de lo que hago"/></p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1000&pause=1000&color=8E89D9&vCenter=true&width=24&height=24&lines=%E2%97%8F&repeat=false" height="14" alt="●"/> **PlugIn** · marketplace que conecta músicos universitarios con clientes, desarrollado con un equipo de la Universidad de los Andes<br/>
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1000&pause=1000&color=E6E3FF&vCenter=true&width=24&height=24&lines=%E2%97%8F&repeat=false" height="14" alt="●"/> **ALWAYSOPEN 24/7** · mercado local con domicilio y recogida simplificados para tiendas de barrio<br/>
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1000&pause=1000&color=6561B1&vCenter=true&width=24&height=24&lines=%E2%97%8F&repeat=false" height="14" alt="●"/> **Interfaz táctil con ESP32-S3** · pantalla de 7 pulgadas con LVGL para productos embebidos<br/>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1000&pause=1000&color=5E7BA3&vCenter=true&width=24&height=24&lines=%E2%97%8F&repeat=false" height="14" alt="●"/> **Capacitación en Proteus** · formé ingenieros del SENA en Bogotá y Cali en simulación electrónica<br/>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1000&pause=1000&color=8E89D9&vCenter=true&width=24&height=24&lines=%E2%97%8F&repeat=false" height="14" alt="●"/> **Docencia en CUN** · antenas y líneas de transmisión, control análogo y circuitos digitales programables con FPGA y VHDL<br/>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1000&pause=1000&color=E6E3FF&vCenter=true&width=24&height=24&lines=%E2%97%8F&repeat=false" height="14" alt="●"/> **Apps y plataformas** · PCEC · LogisticStoreX · MALU · AMM-AGRO · LY Homes · DH Black Car · Ardurobotic<br/>
-
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1000&pause=1000&color=5E7BA3&vCenter=true&width=24&height=24&lines=%E2%97%8F&repeat=false" height="14" alt="●"/>
+**Apps y plataformas** · PCEC · LogisticStoreX · MALU · AMM-AGRO · LY Homes · DH Black Car · Ardurobotic<br/>
 <img src="https://capsule-render.vercel.app/api?type=waving&height=44&color=0:3E3F62,40:594E91,75:6561B1,100:8E89D9&section=header" alt="" width="100%"/>
 
 <p><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1400&color=E6E3FF&vCenter=true&width=560&height=36&lines=Hardware%2C+software+e+IA&repeat=false" alt="Hardware, software e IA"/></p>
