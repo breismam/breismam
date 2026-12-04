@@ -1,29 +1,29 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:2F6B4F,40:7FB069,75:E6AA68,100:CA6B4A&text=La%20t%C3%A9cnica%20no%20domina%20la%20naturaleza%3A%20dialoga%20con%20ella&fontColor=FFF8EC&fontSize=30&fontAlignY=36&desc=Investigaci%C3%B3n%20%C2%B7%20Hardware%20%C2%B7%20IoT%20%C2%B7%20Apps%20%C2%B7%20IA&descSize=16&descAlignY=56&descAlign=50&animation=fadeIn" alt="La técnica no domina la naturaleza: dialoga con ella" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0B2B2B,30:003390,62:6561B1,100:FEBD29&text=La%20t%C3%A9cnica%20no%20domina%20la%20naturaleza%3A%20dialoga%20con%20ella&fontColor=FFFFFF&fontSize=30&fontAlignY=36&desc=Investigaci%C3%B3n%20%C2%B7%20Hardware%20%C2%B7%20IoT%20%C2%B7%20Apps%20%C2%B7%20IA&descSize=16&descAlignY=56&descAlign=50&animation=fadeIn" alt="La técnica no domina la naturaleza: dialoga con ella" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1400&color=7FB069&vCenter=true&width=760&height=34&lines=Energ%C3%ADa+que+sale+de+las+plantas;Potenciostatos+y+espectroscop%C3%ADa+de+impedancia;Redes+de+sensores+como+un+enjambre;Placas+en+Altium%2C+firmware+en+C%2C+enlaces+LoRa+y+4G;Robots+que+se+reconfiguran+cuando+una+pata+falla;Apps+Android%2C+plataformas+web+y+asistentes+con+IA" alt="Áreas de trabajo"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1400&color=FEBD29&vCenter=true&width=760&height=34&lines=Energ%C3%ADa+que+sale+de+las+plantas;Potenciostatos+y+espectroscop%C3%ADa+de+impedancia;Redes+de+sensores+como+un+enjambre;Placas+en+Altium%2C+firmware+en+C%2C+enlaces+LoRa+y+4G;Robots+que+se+reconfiguran+cuando+una+pata+falla;Apps+Android%2C+plataformas+web+y+asistentes+con+IA" alt="Áreas de trabajo"/>
 
-<img src="https://komarev.com/ghpvc/?username=breismam&label=Visitas&color=2F6B4F&style=flat" alt="Visitas"/>
+<img src="https://komarev.com/ghpvc/?username=breismam&label=Visitas&color=6561B1&style=flat" alt="Visitas"/>
 
 </div>
 
 Trabajo en toda la cadena que lleva una señal del mundo físico hasta una decisión: el electrodo que mide, la electrónica que la acondiciona, el firmware que la procesa, el enlace que la transporta y la app que la muestra.
 
-<p><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1400&color=E6AA68&vCenter=true&width=560&height=36&lines=Mapa+mental&repeat=false" alt="Mapa mental"/></p>
+<p><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1400&color=FEBD29&vCenter=true&width=560&height=36&lines=Mapa+mental&repeat=false" alt="Mapa mental"/></p>
 
-<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=2400&color=CA6B4A&vCenter=true&width=460&height=46&lines=T%C3%A9cnica++%E2%87%84++Naturaleza" alt="Técnica dialoga con Naturaleza"/></div>
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=2400&color=6561B1&vCenter=true&width=460&height=46&lines=T%C3%A9cnica++%E2%87%84++Naturaleza" alt="Técnica dialoga con Naturaleza"/></div>
 
-<img src="https://img.shields.io/badge/%20-7FB069?style=flat-square" alt=""/> **Energía** · BioHarvest · cosecha en plantas · electrodos biocompatibles · ultrabajo consumo<br/>
-<img src="https://img.shields.io/badge/%20-3A8E8E?style=flat-square" alt=""/> **Sensores** · BioSwarm-Sense · metales pesados en ríos amazónicos · enjambre descentralizado<br/>
-<img src="https://img.shields.io/badge/%20-D9C7A0?style=flat-square" alt=""/> **Instrumentación** · EIS · potenciostatos · front-ends de bajo ruido · adquisición de datos<br/>
-<img src="https://img.shields.io/badge/%20-E6AA68?style=flat-square" alt=""/> **Hardware e IoT** · Altium · KiCad · STM32 · ESP32 · FPGA con VHDL · LoRa · WiFi · 4G · RS485 · CAN<br/>
-<img src="https://img.shields.io/badge/%20-CA6B4A?style=flat-square" alt=""/> **Software e IA** · Android · Kotlin · plataformas web · chatbots · LLM · análisis de documentos<br/>
-<img src="https://img.shields.io/badge/%20-2F6B4F?style=flat-square" alt=""/> **Robótica** · Firefly Algorithm · marcha tolerante a fallas · aprendizaje por refuerzo<br/>
+<img src="https://img.shields.io/badge/%20-FEBD29?style=flat-square" alt=""/> **Energía** · BioHarvest · cosecha en plantas · electrodos biocompatibles · ultrabajo consumo<br/>
+<img src="https://img.shields.io/badge/%20-5E7BA3?style=flat-square" alt=""/> **Sensores** · BioSwarm-Sense · metales pesados en ríos amazónicos · enjambre descentralizado<br/>
+<img src="https://img.shields.io/badge/%20-6561B1?style=flat-square" alt=""/> **Instrumentación** · EIS · potenciostatos · front-ends de bajo ruido · adquisición de datos<br/>
+<img src="https://img.shields.io/badge/%20-594E91?style=flat-square" alt=""/> **Hardware e IoT** · Altium · KiCad · STM32 · ESP32 · FPGA con VHDL · LoRa · WiFi · 4G · RS485 · CAN<br/>
+<img src="https://img.shields.io/badge/%20-FEBD29?style=flat-square" alt=""/> **Software e IA** · Android · Kotlin · plataformas web · chatbots · LLM · análisis de documentos<br/>
+<img src="https://img.shields.io/badge/%20-5E7BA3?style=flat-square" alt=""/> **Robótica** · Firefly Algorithm · marcha tolerante a fallas · aprendizaje por refuerzo<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=44&color=0:2F6B4F,40:7FB069,75:E6AA68,100:CA6B4A&section=header" alt="" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=44&color=0:0B2B2B,30:003390,62:6561B1,100:FEBD29&section=header" alt="" width="100%"/>
 
-<p><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1400&color=7FB069&vCenter=true&width=560&height=36&lines=Investigaci%C3%B3n&repeat=false" alt="Investigación"/></p>
+<p><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1400&color=5E7BA3&vCenter=true&width=560&height=36&lines=Investigaci%C3%B3n&repeat=false" alt="Investigación"/></p>
 
 **BioHarvest.** Una planta y el suelo forman una celda electroquímica natural que entrega microvatios con impedancia alta. Pruebo electrodos biocompatibles y diseño la electrónica que acumula esa energía y la gasta por ráfagas en un nodo IoT sin baterías (tesis de maestría).
 
@@ -31,9 +31,9 @@ Trabajo en toda la cadena que lleva una señal del mundo físico hasta una decis
 
 **Instrumentación y robótica.** Espectroscopía de impedancia (EIS) con front-ends y potenciostatos de bajo costo, y marcha tolerante a fallas en robots con patas optimizada con el algoritmo de luciérnagas.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=44&color=0:2F6B4F,40:7FB069,75:E6AA68,100:CA6B4A&section=header" alt="" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=44&color=0:0B2B2B,30:003390,62:6561B1,100:FEBD29&section=header" alt="" width="100%"/>
 
-<p><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1400&color=E6AA68&vCenter=true&width=560&height=36&lines=Hardware%2C+software+e+IA&repeat=false" alt="Hardware, software e IA"/></p>
+<p><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1400&color=FEBD29&vCenter=true&width=560&height=36&lines=Hardware%2C+software+e+IA&repeat=false" alt="Hardware, software e IA"/></p>
 
 **Hardware e IoT.** Placas y etapas de potencia en Altium y KiCad, firmware en C para STM32, ESP32 y Microchip, FPGA con VHDL, comunicaciones industriales y telemetría en la nube, validado en LTspice, NGSpice, Proteus y ANSYS.
 
@@ -41,7 +41,7 @@ Trabajo en toda la cadena que lleva una señal del mundo físico hasta una decis
 
 **IA e infraestructura.** Chatbots, asistentes y LLM aplicados a productos reales, aprendizaje por refuerzo para control, y soporte IT: redes, servidores y auditoría.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=44&color=0:2F6B4F,40:7FB069,75:E6AA68,100:CA6B4A&section=header" alt="" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=44&color=0:0B2B2B,30:003390,62:6561B1,100:FEBD29&section=header" alt="" width="100%"/>
 
 <div align="center">
 
@@ -49,7 +49,7 @@ Trabajo en toda la cadena que lleva una señal del mundo físico hasta una decis
 
 <sub>Además: Altium · KiCad · LTspice · NGSpice · Proteus · ANSYS · STM32 · ESP32 · VHDL · Assembly</sub>
 
-<img src="https://streak-stats.demolab.com/?user=breismam&theme=dark&hide_border=true&background=0d111700&ring=7FB069&fire=E6AA68&currStreakLabel=7FB069&sideLabels=E6AA68&currStreakNum=FFF8EC&sideNums=FFF8EC&dates=D9C7A0" alt="Estadísticas de GitHub"/>
+<img src="https://streak-stats.demolab.com/?user=breismam&theme=dark&hide_border=true&background=0d111700&ring=6561B1&fire=FEBD29&currStreakLabel=FEBD29&sideLabels=5E7BA3&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9AA8BD" alt="Estadísticas de GitHub"/>
 
 <a href="https://xiuaelectronics.com">XiuaElectronics</a> ·
 <a href="https://github.com/breismam">GitHub</a> ·
@@ -59,4 +59,4 @@ Trabajo en toda la cadena que lleva una señal del mundo físico hasta una decis
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:2F6B4F,40:7FB069,75:E6AA68,100:CA6B4A&section=footer" alt="" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:0B2B2B,30:003390,62:6561B1,100:FEBD29&section=footer" alt="" width="100%"/>
