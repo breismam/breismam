@@ -4,6 +4,8 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=1500&color=2DD4A7&vCenter=true&width=780&height=40&lines=Energ%C3%ADa+que+sale+de+las+plantas;Potenciostatos+y+espectroscop%C3%ADa+de+impedancia;Redes+de+sensores+como+un+enjambre;Placas+en+Altium%2C+firmware+en+C%2C+enlaces+LoRa+y+4G;Robots+que+se+reconfiguran+cuando+una+pata+falla;Apps+Android%2C+plataformas+web+y+asistentes+con+IA" alt="Áreas de trabajo"/>
 
+<img src="https://komarev.com/ghpvc/?username=breismam&label=Visitas&color=2DD4A7&style=flat" alt="Visitas"/>
+
 </div>
 
 Trabajo en toda la cadena que lleva una señal del mundo físico hasta una decisión: el electrodo que mide, la electrónica que la acondiciona, el firmware que la procesa, el enlace que la transporta y la aplicación que la muestra.
@@ -99,17 +101,31 @@ Desarrollo web, apps Android nativas en Kotlin, APIs y sistemas de gestión a la
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=70&color=0:2DD4A7,35:5BC8FF,70:B79CFF,100:FF7A90&section=header" alt="" width="100%"/>
 
-<p><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=1500&color=B79CFF&vCenter=true&width=620&height=46&lines=Inteligencia+artificial&repeat=false" alt="Inteligencia artificial"/></p>
+<p><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=1500&color=B79CFF&vCenter=true&width=620&height=46&lines=Inteligencia+artificial+e+infraestructura&repeat=false" alt="Inteligencia artificial e infraestructura"/></p>
 
-IA generativa en productos reales: chatbots empresariales, asistentes virtuales a medida, integración de LLM y análisis automático de documentos. Y en investigación, machine learning y aprendizaje por refuerzo orientados a control y sistemas ciberfísicos, pensados para lo que realmente corre en un microcontrolador.
+**IA generativa en productos reales:** chatbots empresariales, asistentes virtuales a medida, integración de LLM y análisis automático de documentos. En investigación, machine learning y aprendizaje por refuerzo orientados a control y sistemas ciberfísicos.
 
-<p><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=1500&color=5BC8FF&vCenter=true&width=620&height=46&lines=Infraestructura+y+soporte+IT&repeat=false" alt="Infraestructura y soporte IT"/></p>
-
-Redes empresariales, configuración de servidores, clonación y formateo de equipos, repotenciación de PCs, portátiles y servidores, mantenimiento preventivo y correctivo, forense digital y consultoría de auditoría.
+**Infraestructura y soporte IT:** redes empresariales, servidores, clonación y formateo de equipos, repotenciación, mantenimiento, forense digital y consultoría de auditoría.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=70&color=0:2DD4A7,35:5BC8FF,70:B79CFF,100:FF7A90&section=header" alt="" width="100%"/>
 
-<p><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=1500&color=2DD4A7&vCenter=true&width=620&height=46&lines=Repositorios&repeat=false" alt="Repositorios"/></p>
+<p><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=1500&color=5BC8FF&vCenter=true&width=620&height=46&lines=Lenguajes+y+herramientas&repeat=false" alt="Lenguajes y herramientas"/></p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,cs,python,kotlin,androidstudio,js,html,css,git,linux,raspberrypi,arduino,matlab,latex&perline=15" alt="Lenguajes y herramientas"/>
+</p>
+
+<p align="center"><sub>Además: Altium · KiCad · LTspice · NGSpice · Proteus · ANSYS · STM32 · ESP32 · FPGA con VHDL · Assembly</sub></p>
+
+<p><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=1500&color=2DD4A7&vCenter=true&width=620&height=46&lines=Estad%C3%ADsticas&repeat=false" alt="Estadísticas"/></p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=breismam&theme=dark&hide_border=true&background=0d111700&ring=2DD4A7&fire=FFB454&currStreakLabel=2DD4A7&sideLabels=B79CFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9FD9C6" alt="Estadísticas de GitHub"/>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=70&color=0:2DD4A7,35:5BC8FF,70:B79CFF,100:FF7A90&section=header" alt="" width="100%"/>
+
+<p><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=1500&color=FFD166&vCenter=true&width=620&height=46&lines=Repositorios&repeat=false" alt="Repositorios"/></p>
 
 - **BioHarvest**: cosecha de energía bioelectroquímica con electrodos biocompatibles y nodos IoT autónomos.
 - **Proteus IoT Projects**: simulaciones y ejemplos de sistemas IoT con microcontrolador, sensores y comunicaciones.
